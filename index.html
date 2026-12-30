@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الة حاسبة تفاعلية</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <h1>الة حاسبة تفاعلية</h1>
+  </header>
+
+  <main>
+    <div class="calculator">
+      <p class="calc-title">الة حاسبة بلغة JAVASCRIPT</p>
+
+      <div class="display" id="display" dir="ltr" role="status" aria-live="polite">0</div>
+
+      <div class="buttons" dir="ltr">
+        <button class="btn clear" data-action="clear" aria-label="مسح الكل">C</button>
+        <button class="btn delete" data-action="delete" aria-label="حذف اخر رقم">⌫</button>
+        <button class="btn operator" data-operator="%" aria-label="باقي القسمة">%</button>
+        <button class="btn operator" data-operator="/" aria-label="قسمة">÷</button>
+
+        <button class="btn" data-number="7">7</button>
+        <button class="btn" data-number="8">8</button>
+        <button class="btn" data-number="9">9</button>
+        <button class="btn operator" data-operator="*" aria-label="ضرب">×</button>
+
+        <button class="btn" data-number="4">4</button>
+        <button class="btn" data-number="5">5</button>
+        <button class="btn" data-number="6">6</button>
+        <button class="btn operator" data-operator="-" aria-label="طرح">−</button>
+
+        <button class="btn" data-number="1">1</button>
+        <button class="btn" data-number="2">2</button>
+        <button class="btn" data-number="3">3</button>
+        <button class="btn operator" data-operator="+" aria-label="جمع">+</button>
+
+        <button class="btn zero" data-number="0">0</button>
+        <button class="btn" data-number="." aria-label="فاصلة عشرية">.</button>
+        <button class="btn empty-btn" disabled aria-hidden="true" tabindex="-1"></button>
+
+        <button class="btn equals" data-action="equals" aria-label="يساوي">=</button>
+      </div>
+    </div>
+
+    <div class="shortcuts-box">
+      <h3>اختصارات لوحة المفاتيح</h3>
+      <p>
+        استخدم <kbd>0–9</kbd> لإدخال الأرقام، و <kbd>+ − * /</kbd> للعمليات الحسابية، و
+        <kbd>Enter</kbd> أو <kbd>=</kbd> لحساب النتيجة، و <kbd>Escape</kbd> للمسح، و
+        <kbd>Backspace</kbd> لحذف اخر رقم
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>جامعة الأقصى — تصميم وادارة مواقع الانترنت 1</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
